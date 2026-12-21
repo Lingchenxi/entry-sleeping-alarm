@@ -1,11 +1,12 @@
-// Sleeping through the alarm, first entry on a just-opened free bounty.
-// Sixteen candidates were written; background music was strongest.
-// Admitting the alarm went off makes the excuse funnier than denial.
-// Promoted to background music is a believable half-asleep detail.
-// Slept through the whole concert escalates the lie to a finale.
+// Sleeping through the alarm, rewrite after round one gave no score.
+// Sixteen fresh candidates were written; the cat accomplice was strongest.
+// The alarm really rang, so the excuse admits the evidence.
+// A cat knocking it off the nightstand is a concrete culprit.
+// Calling it a team decision spreads the blame with a straight face.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "My alarm did go off; I promoted it to background music and slept through the whole concert.";
+  "My alarm rang at seven, my cat knocked it off the nightstand, and we agreed to call it a team decision.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
-// Revision 2026-12-20 evening: background music line, 91 characters, final.
+// Revision one: line is 103 characters, inside the length gate.
+// Revision two: team decision kept as the closing reversal.
